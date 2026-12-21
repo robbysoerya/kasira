@@ -1,11 +1,11 @@
 import 'package:bloc_test/bloc_test.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:kasira/core/error/failures.dart';
+import 'package:kasira/core/error/result.dart';
+import 'package:kasira/features/auth/domain/entities/auth_account.dart';
+import 'package:kasira/features/auth/domain/repositories/auth_repository.dart';
+import 'package:kasira/features/auth/presentation/bloc/auth_bloc.dart';
 import 'package:mocktail/mocktail.dart';
-import 'package:pos_app_mobile/core/error/failures.dart';
-import 'package:pos_app_mobile/core/error/result.dart';
-import 'package:pos_app_mobile/features/auth/domain/entities/auth_account.dart';
-import 'package:pos_app_mobile/features/auth/domain/repositories/auth_repository.dart';
-import 'package:pos_app_mobile/features/auth/presentation/bloc/auth_bloc.dart';
 
 class _MockAuthRepository extends Mock implements AuthRepository {}
 

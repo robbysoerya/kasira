@@ -2,17 +2,17 @@ import 'package:bloc_test/bloc_test.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:intl/date_symbol_data_local.dart';
+import 'package:kasira/core/database/app_database.dart';
+import 'package:kasira/core/theme/app_theme.dart';
+import 'package:kasira/features/categories/presentation/bloc/categories_bloc.dart';
+import 'package:kasira/features/products/data/repositories/product_repository_impl.dart';
+import 'package:kasira/features/products/domain/entities/product.dart';
+import 'package:kasira/features/products/presentation/bloc/products_bloc.dart';
+import 'package:kasira/features/products/presentation/pages/products_page.dart';
+import 'package:kasira/features/products/presentation/widgets/stock_sheets.dart';
+import 'package:kasira/l10n/generated/app_localizations.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:mocktail/mocktail.dart';
-import 'package:pos_app_mobile/core/database/app_database.dart';
-import 'package:pos_app_mobile/core/theme/app_theme.dart';
-import 'package:pos_app_mobile/features/categories/presentation/bloc/categories_bloc.dart';
-import 'package:pos_app_mobile/features/products/data/repositories/product_repository_impl.dart';
-import 'package:pos_app_mobile/features/products/domain/entities/product.dart';
-import 'package:pos_app_mobile/features/products/presentation/bloc/products_bloc.dart';
-import 'package:pos_app_mobile/features/products/presentation/pages/products_page.dart';
-import 'package:pos_app_mobile/features/products/presentation/widgets/stock_sheets.dart';
-import 'package:pos_app_mobile/l10n/generated/app_localizations.dart';
 
 class _MockProductsBloc extends MockBloc<ProductsEvent, ProductsState>
     implements ProductsBloc {}

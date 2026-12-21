@@ -1,4 +1,4 @@
-# Kasira (`pos_app_mobile`)
+# Kasira (`kasira`)
 
 Offline-first Android & Huawei Point of Sale (POS) application built with **Flutter 3.50.3 (FVM)**, **Clean Architecture**, **BLoC**, **encrypted Drift SQLite (`sqlite3mc`)**, **Multi-Cashier LAN Sync**, and **`fluetooth_plus` + `easy_thermal_printer`**.
 
@@ -28,6 +28,7 @@ Offline-first Android & Huawei Point of Sale (POS) application built with **Flut
   - Custom zero-dependency responsive scaling (`AppScreen` / `AppScreenScope`) with per-breakpoint baselines (`smallCompact`, `compact`, `medium`, `expanded`) and extreme OEM font-scale clamping.
   - Native Android 12+ zero-blink splash screen and adaptive/monochrome **Kasira** receipt-monogram launcher icon.
 - **Database & Security:** Drift SQLite compiled with `sqlite3mc` encryption (`hooks.user_defines.sqlite3.source: sqlite3mc`), key management via `flutter_secure_storage` with in-memory read-through caching.
+- **Type-Safe Native Bridges:** Android host APIs (`LanSyncHostApi`, `HuaweiAuthHostApi`) are generated with **Pigeon** from [pigeons/native_bridges.dart](pigeons/native_bridges.dart) (no raw string-based `MethodChannel` parsing).
 - **Performance:** Parallelized cold start with post-frame deferral for 120Hz display mode (`flutter_displaymode`), wakelock, LAN sync, and printer init; zero synchronous file I/O in `build()`; `Isolate.run` offload for gzip backup/restore, Host sync snapshots, and large CSV exports; `RepaintBoundary` & `BlocSelector`.
 - **Localization:** 100% English source code; Bahasa Indonesia (`lib/l10n/app_id.arb`) and English (`lib/l10n/app_en.arb`) UI copy kept in sync via `fvm flutter gen-l10n`.
 
@@ -46,6 +47,7 @@ lib/
 │   ├── formatting/      # Cached currency & date formatters
 │   ├── network/         # Connectivity checks
 │   ├── pagination/      # Cursor/offset pagination primitives
+│   ├── platform/        # Generated Pigeon host API bindings
 │   ├── responsive/      # AppScreen & AppBreakpoints system
 │   ├── security/        # Secure storage & crypto utilities
 │   ├── sharing/         # File & receipt sharing helpers
@@ -75,6 +77,9 @@ fvm flutter gen-l10n
 
 # (When editing Drift tables/DAOs) Regenerate database code
 fvm dart run build_runner build --delete-conflicting-outputs
+
+# (When editing pigeons/native_bridges.dart) Regenerate Dart & Kotlin bindings
+fvm dart run pigeon --input pigeons/native_bridges.dart
 
 # 2. Verify code quality & test suite (unit, SQLite, LAN sync, printer & 6-viewport overflow tests)
 fvm flutter analyze
@@ -106,8 +111,8 @@ fvm flutter build apk --release --split-per-abi --flavor hms -t lib/main_hms.dar
 
 ## Cloud Provider Setup Notes
 
-1. **Google (`gms` — `com.robby.pos`):** Register debug/release SHA-1 fingerprints in Google Cloud Console, enable **Google Drive API**, and pass your OAuth **Web Client ID** via `--dart-define=GOOGLE_SERVER_CLIENT_ID=...`.
-2. **Huawei (`hms` — `com.robby.pos.huawei`):** Place `agconnect-services.json` (git-ignored) under `android/app/src/hms/`, register SHA-256 in AppGallery Connect with **Account Kit** and **Drive Kit** enabled, and pass `--dart-define=HUAWEI_APP_ID=...`.
+1. **Google (`gms` — `com.robbysoerya.kasira`):** Register debug/release SHA-1 fingerprints in Google Cloud Console, enable **Google Drive API**, and pass your OAuth **Web Client ID** via `--dart-define=GOOGLE_SERVER_CLIENT_ID=...`.
+2. **Huawei (`hms` — `com.robbysoerya.kasira.huawei`):** Place `agconnect-services.json` (git-ignored) under `android/app/src/hms/`, register SHA-256 in AppGallery Connect with **Account Kit** and **Drive Kit** enabled, and pass `--dart-define=HUAWEI_APP_ID=...`.
 3. **Release Signing:** Configure `android/key.properties` and your release keystore (both git-ignored) before publishing to Play Store or AppGallery.
 
 ## Codebase Knowledge Graph

@@ -3,19 +3,19 @@ import 'dart:async';
 import 'package:bloc_test/bloc_test.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:kasira/core/error/failures.dart';
+import 'package:kasira/core/theme/app_theme.dart';
+import 'package:kasira/features/auth/domain/entities/auth_account.dart';
+import 'package:kasira/features/auth/presentation/bloc/auth_bloc.dart';
+import 'package:kasira/features/backup/presentation/bloc/backup_bloc.dart';
+import 'package:kasira/features/printer/domain/entities/printer_device.dart';
+import 'package:kasira/features/printer/presentation/bloc/printer_bloc.dart';
+import 'package:kasira/features/settings/domain/entities/app_settings.dart';
+import 'package:kasira/features/settings/presentation/bloc/settings_bloc.dart';
+import 'package:kasira/features/settings/presentation/pages/settings_page.dart';
+import 'package:kasira/l10n/generated/app_localizations.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:mocktail/mocktail.dart';
-import 'package:pos_app_mobile/core/error/failures.dart';
-import 'package:pos_app_mobile/core/theme/app_theme.dart';
-import 'package:pos_app_mobile/features/auth/domain/entities/auth_account.dart';
-import 'package:pos_app_mobile/features/auth/presentation/bloc/auth_bloc.dart';
-import 'package:pos_app_mobile/features/backup/presentation/bloc/backup_bloc.dart';
-import 'package:pos_app_mobile/features/printer/domain/entities/printer_device.dart';
-import 'package:pos_app_mobile/features/printer/presentation/bloc/printer_bloc.dart';
-import 'package:pos_app_mobile/features/settings/domain/entities/app_settings.dart';
-import 'package:pos_app_mobile/features/settings/presentation/bloc/settings_bloc.dart';
-import 'package:pos_app_mobile/features/settings/presentation/pages/settings_page.dart';
-import 'package:pos_app_mobile/l10n/generated/app_localizations.dart';
 
 class _MockAuthBloc extends MockBloc<AuthEvent, AuthState> implements AuthBloc {}
 

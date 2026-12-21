@@ -1,4 +1,4 @@
-name: pos_app_mobile
+name: kasira
 description: Offline-first Point of Sale mobile application for Android and Huawei devices.
 publish_to: 'none'
 version: 1.0.0+1
@@ -63,6 +63,7 @@ dev_dependencies:
   mocktail: ^1.0.4
   drift_dev: ^2.32.0
   build_runner: ^2.7.1
+  pigeon: ^31.1.0
 
 hooks:
   user_defines:

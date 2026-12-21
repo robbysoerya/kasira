@@ -1,4 +1,4 @@
-package com.robby.pos
+package com.robbysoerya.kasira
 
 import android.app.Notification
 import android.app.NotificationChannel
@@ -20,13 +20,13 @@ import androidx.core.app.NotificationCompat
  */
 class LanSyncForegroundService : Service() {
     companion object {
-        const val ACTION_START = "com.robby.pos.action.START_LAN_HOST"
-        const val ACTION_UPDATE = "com.robby.pos.action.UPDATE_LAN_HOST"
-        const val ACTION_STOP = "com.robby.pos.action.STOP_LAN_HOST"
+        const val ACTION_START = "com.robbysoerya.kasira.action.START_LAN_HOST"
+        const val ACTION_UPDATE = "com.robbysoerya.kasira.action.UPDATE_LAN_HOST"
+        const val ACTION_STOP = "com.robbysoerya.kasira.action.STOP_LAN_HOST"
         const val EXTRA_TITLE = "extra_title"
         const val EXTRA_SUBTITLE = "extra_subtitle"
 
-        private const val CHANNEL_ID = "pos_lan_sync_host"
+        private const val CHANNEL_ID = "kasira_lan_sync_host"
         private const val CHANNEL_NAME = "Kasir Utama (Wi-Fi Sync)"
         private const val NOTIFICATION_ID = 4102
     }
@@ -115,7 +115,7 @@ class LanSyncForegroundService : Service() {
                 val pm = getSystemService(Context.POWER_SERVICE) as PowerManager
                 wakeLock = pm.newWakeLock(
                     PowerManager.PARTIAL_WAKE_LOCK,
-                    "POSKasir::LanSyncHostWakeLock",
+                    "Kasira::LanSyncHostWakeLock",
                 ).apply {
                     setReferenceCounted(false)
                     acquire()
@@ -134,7 +134,7 @@ class LanSyncForegroundService : Service() {
                     @Suppress("DEPRECATION")
                     WifiManager.WIFI_MODE_FULL_HIGH_PERF
                 }
-                wifiLock = wm.createWifiLock(mode, "POSKasir::LanSyncHostWifiLock").apply {
+                wifiLock = wm.createWifiLock(mode, "Kasira::LanSyncHostWifiLock").apply {
                     setReferenceCounted(false)
                     acquire()
                 }

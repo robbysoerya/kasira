@@ -1,8 +1,8 @@
 import 'package:easy_thermal_printer/easy_thermal_printer.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:intl/date_symbol_data_local.dart';
-import 'package:pos_app_mobile/features/printer/data/mappers/receipt_builder_mapper.dart';
-import 'package:pos_app_mobile/features/printer/domain/entities/printer_device.dart';
+import 'package:kasira/features/printer/data/mappers/receipt_builder_mapper.dart';
+import 'package:kasira/features/printer/domain/entities/printer_device.dart';
 
 void main() {
   setUpAll(() async {

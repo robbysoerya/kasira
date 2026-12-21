@@ -2,6 +2,7 @@ import 'package:flutter/services.dart';
 import 'package:google_sign_in/google_sign_in.dart';
 
 import '../../../../core/constants/app_constants.dart';
+import '../../../../core/platform/native_bridges.g.dart';
 import '../../domain/entities/auth_account.dart';
 
 abstract interface class CloudAuthDataSource {
@@ -67,16 +68,15 @@ class GoogleAuthDataSource implements CloudAuthDataSource {
 }
 
 class HuaweiAuthDataSource implements CloudAuthDataSource {
-  HuaweiAuthDataSource({MethodChannel? channel})
-      : _channel = channel ?? const MethodChannel('com.robby.pos/huawei_auth');
+  HuaweiAuthDataSource({HuaweiAuthHostApi? hostApi})
+      : _hostApi = hostApi ?? HuaweiAuthHostApi();
 
-  final MethodChannel _channel;
+  final HuaweiAuthHostApi _hostApi;
 
   @override
   Future<AuthAccount> signIn() async {
-    final Map<Object?, Object?>? result =
-        await _channel.invokeMapMethod<Object?, Object?>('signIn');
-    if (result == null) {
+    final HuaweiAuthProfile? profile = await _hostApi.signIn();
+    if (profile == null) {
       throw PlatformException(
         code: 'SIGN_IN_CANCELLED',
         message: 'Huawei ID sign-in was cancelled.',
@@ -85,18 +85,17 @@ class HuaweiAuthDataSource implements CloudAuthDataSource {
 
     return AuthAccount(
       provider: AuthProviderType.huawei,
-      accountId: (result['unionId'] as String?) ?? '',
-      email: (result['email'] as String?) ?? '',
-      displayName: (result['displayName'] as String?) ?? 'Huawei User',
-      photoUrl: result['avatarUri'] as String?,
+      accountId: profile.unionId,
+      email: profile.email,
+      displayName:
+          profile.displayName.isEmpty ? 'Huawei User' : profile.displayName,
+      photoUrl: profile.avatarUri,
     );
   }
 
   @override
   Future<String> requestDriveAccessToken() async {
-    final Map<Object?, Object?>? result =
-        await _channel.invokeMapMethod<Object?, Object?>('silentSignIn');
-    final String? token = result?['accessToken'] as String?;
+    final String? token = await _hostApi.silentSignIn();
     if (token == null || token.isEmpty) {
       throw PlatformException(
         code: 'NO_TOKEN',
@@ -108,6 +107,6 @@ class HuaweiAuthDataSource implements CloudAuthDataSource {
 
   @override
   Future<void> signOut() async {
-    await _channel.invokeMethod<void>('signOut');
+    await _hostApi.signOut();
   }
 }

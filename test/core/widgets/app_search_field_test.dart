@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:kasira/core/constants/app_constants.dart';
+import 'package:kasira/core/theme/app_theme.dart';
+import 'package:kasira/core/widgets/app_search_field.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:pos_app_mobile/core/constants/app_constants.dart';
-import 'package:pos_app_mobile/core/theme/app_theme.dart';
-import 'package:pos_app_mobile/core/widgets/app_search_field.dart';
 
 void main() {
   testWidgets('debounces rapid typing and fires clear/submit immediately',

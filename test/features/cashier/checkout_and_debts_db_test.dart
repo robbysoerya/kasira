@@ -1,12 +1,12 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:pos_app_mobile/core/database/app_database.dart';
-import 'package:pos_app_mobile/features/cashier/data/repositories/cashier_repository_impl.dart';
-import 'package:pos_app_mobile/features/cashier/domain/entities/cart_item.dart';
-import 'package:pos_app_mobile/features/cashier/presentation/bloc/checkout_bloc.dart';
-import 'package:pos_app_mobile/features/debts/data/repositories/debt_repository_impl.dart';
-import 'package:pos_app_mobile/features/debts/domain/entities/customer.dart';
-import 'package:pos_app_mobile/features/products/data/repositories/product_repository_impl.dart';
-import 'package:pos_app_mobile/features/products/domain/entities/product.dart';
+import 'package:kasira/core/database/app_database.dart';
+import 'package:kasira/features/cashier/data/repositories/cashier_repository_impl.dart';
+import 'package:kasira/features/cashier/domain/entities/cart_item.dart';
+import 'package:kasira/features/cashier/presentation/bloc/checkout_bloc.dart';
+import 'package:kasira/features/debts/data/repositories/debt_repository_impl.dart';
+import 'package:kasira/features/debts/domain/entities/customer.dart';
+import 'package:kasira/features/products/data/repositories/product_repository_impl.dart';
+import 'package:kasira/features/products/domain/entities/product.dart';
 
 void main() {
   late AppDatabase db;

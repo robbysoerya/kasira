@@ -3,14 +3,14 @@ import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:kasira/core/database/app_database.dart';
+import 'package:kasira/features/auth/domain/repositories/auth_repository.dart';
+import 'package:kasira/features/backup/data/datasources/cloud_backup_datasource.dart';
+import 'package:kasira/features/backup/data/mappers/backup_interop_mapper.dart';
+import 'package:kasira/features/backup/data/repositories/backup_repository_impl.dart';
+import 'package:kasira/features/debts/domain/entities/customer.dart';
+import 'package:kasira/features/settings/data/repositories/settings_repository_impl.dart';
 import 'package:mocktail/mocktail.dart';
-import 'package:pos_app_mobile/core/database/app_database.dart';
-import 'package:pos_app_mobile/features/auth/domain/repositories/auth_repository.dart';
-import 'package:pos_app_mobile/features/backup/data/datasources/cloud_backup_datasource.dart';
-import 'package:pos_app_mobile/features/backup/data/mappers/backup_interop_mapper.dart';
-import 'package:pos_app_mobile/features/backup/data/repositories/backup_repository_impl.dart';
-import 'package:pos_app_mobile/features/debts/domain/entities/customer.dart';
-import 'package:pos_app_mobile/features/settings/data/repositories/settings_repository_impl.dart';
 
 class _MockAuthRepository extends Mock implements AuthRepository {}
 

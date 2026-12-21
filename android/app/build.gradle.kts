@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.robby.pos"
+    namespace = "com.robbysoerya.kasira"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -15,7 +15,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.robby.pos"
+        applicationId = "com.robbysoerya.kasira"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode

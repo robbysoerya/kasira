@@ -3,21 +3,21 @@ import 'dart:async';
 import 'package:bloc_test/bloc_test.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:kasira/core/database/app_database.dart';
+import 'package:kasira/core/formatting/formatters.dart';
+import 'package:kasira/core/theme/app_theme.dart';
+import 'package:kasira/features/cashier/data/repositories/cashier_repository_impl.dart';
+import 'package:kasira/features/cashier/domain/entities/cart_item.dart';
+import 'package:kasira/features/cashier/domain/repositories/cashier_repository.dart';
+import 'package:kasira/features/debts/data/repositories/debt_repository_impl.dart';
+import 'package:kasira/features/debts/domain/entities/customer.dart';
+import 'package:kasira/features/debts/presentation/bloc/debts_bloc.dart';
+import 'package:kasira/features/debts/presentation/pages/debts_page.dart';
+import 'package:kasira/features/settings/domain/entities/app_settings.dart';
+import 'package:kasira/features/settings/domain/repositories/settings_repository.dart';
+import 'package:kasira/l10n/generated/app_localizations.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:mocktail/mocktail.dart';
-import 'package:pos_app_mobile/core/database/app_database.dart';
-import 'package:pos_app_mobile/core/formatting/formatters.dart';
-import 'package:pos_app_mobile/core/theme/app_theme.dart';
-import 'package:pos_app_mobile/features/cashier/data/repositories/cashier_repository_impl.dart';
-import 'package:pos_app_mobile/features/cashier/domain/entities/cart_item.dart';
-import 'package:pos_app_mobile/features/cashier/domain/repositories/cashier_repository.dart';
-import 'package:pos_app_mobile/features/debts/data/repositories/debt_repository_impl.dart';
-import 'package:pos_app_mobile/features/debts/domain/entities/customer.dart';
-import 'package:pos_app_mobile/features/debts/presentation/bloc/debts_bloc.dart';
-import 'package:pos_app_mobile/features/debts/presentation/pages/debts_page.dart';
-import 'package:pos_app_mobile/features/settings/domain/entities/app_settings.dart';
-import 'package:pos_app_mobile/features/settings/domain/repositories/settings_repository.dart';
-import 'package:pos_app_mobile/l10n/generated/app_localizations.dart';
 
 class _MockDebtsBloc extends MockBloc<DebtsEvent, DebtsState>
     implements DebtsBloc {}

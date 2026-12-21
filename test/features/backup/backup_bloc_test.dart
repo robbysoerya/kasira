@@ -3,12 +3,12 @@ import 'dart:typed_data';
 
 import 'package:bloc_test/bloc_test.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:kasira/core/error/failures.dart';
+import 'package:kasira/core/error/result.dart';
+import 'package:kasira/features/backup/domain/entities/cloud_backup_item.dart';
+import 'package:kasira/features/backup/domain/repositories/backup_repository.dart';
+import 'package:kasira/features/backup/presentation/bloc/backup_bloc.dart';
 import 'package:mocktail/mocktail.dart';
-import 'package:pos_app_mobile/core/error/failures.dart';
-import 'package:pos_app_mobile/core/error/result.dart';
-import 'package:pos_app_mobile/features/backup/domain/entities/cloud_backup_item.dart';
-import 'package:pos_app_mobile/features/backup/domain/repositories/backup_repository.dart';
-import 'package:pos_app_mobile/features/backup/presentation/bloc/backup_bloc.dart';
 
 class _MockBackupRepository extends Mock implements BackupRepository {}
 

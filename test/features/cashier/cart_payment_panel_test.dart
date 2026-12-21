@@ -1,18 +1,18 @@
 import 'package:bloc_test/bloc_test.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:kasira/core/formatting/formatters.dart';
+import 'package:kasira/core/theme/app_theme.dart';
+import 'package:kasira/features/cashier/domain/entities/cart_item.dart';
+import 'package:kasira/features/cashier/presentation/bloc/cart_bloc.dart';
+import 'package:kasira/features/cashier/presentation/bloc/checkout_bloc.dart';
+import 'package:kasira/features/cashier/presentation/widgets/cart_payment_panel.dart';
+import 'package:kasira/features/debts/domain/repositories/debt_repository.dart';
+import 'package:kasira/features/settings/domain/entities/app_settings.dart';
+import 'package:kasira/features/settings/domain/repositories/settings_repository.dart';
+import 'package:kasira/l10n/generated/app_localizations.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:mocktail/mocktail.dart';
-import 'package:pos_app_mobile/core/formatting/formatters.dart';
-import 'package:pos_app_mobile/core/theme/app_theme.dart';
-import 'package:pos_app_mobile/features/cashier/domain/entities/cart_item.dart';
-import 'package:pos_app_mobile/features/cashier/presentation/bloc/cart_bloc.dart';
-import 'package:pos_app_mobile/features/cashier/presentation/bloc/checkout_bloc.dart';
-import 'package:pos_app_mobile/features/cashier/presentation/widgets/cart_payment_panel.dart';
-import 'package:pos_app_mobile/features/debts/domain/repositories/debt_repository.dart';
-import 'package:pos_app_mobile/features/settings/domain/entities/app_settings.dart';
-import 'package:pos_app_mobile/features/settings/domain/repositories/settings_repository.dart';
-import 'package:pos_app_mobile/l10n/generated/app_localizations.dart';
 
 class _MockCartBloc extends MockBloc<CartEvent, CartState>
     implements CartBloc {}

@@ -5,22 +5,22 @@ import 'package:easy_thermal_printer/easy_thermal_printer.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:intl/date_symbol_data_local.dart';
+import 'package:kasira/core/database/app_database.dart';
+import 'package:kasira/core/sharing/pos_share_helper.dart';
+import 'package:kasira/core/theme/app_theme.dart';
+import 'package:kasira/features/debts/domain/entities/customer.dart';
+import 'package:kasira/features/history/presentation/widgets/history_ledger_widgets.dart';
+import 'package:kasira/features/printer/data/mappers/receipt_builder_mapper.dart';
+import 'package:kasira/features/printer/domain/entities/printer_device.dart';
+import 'package:kasira/features/printer/presentation/bloc/printer_bloc.dart';
+import 'package:kasira/features/settings/data/repositories/settings_repository_impl.dart';
+import 'package:kasira/features/settings/domain/entities/app_settings.dart';
+import 'package:kasira/features/settings/presentation/bloc/settings_bloc.dart';
+import 'package:kasira/features/settings/presentation/widgets/settings_sheets.dart';
+import 'package:kasira/l10n/generated/app_localizations.dart';
+import 'package:kasira/l10n/generated/app_localizations_id.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:mocktail/mocktail.dart';
-import 'package:pos_app_mobile/core/database/app_database.dart';
-import 'package:pos_app_mobile/core/sharing/pos_share_helper.dart';
-import 'package:pos_app_mobile/core/theme/app_theme.dart';
-import 'package:pos_app_mobile/features/debts/domain/entities/customer.dart';
-import 'package:pos_app_mobile/features/history/presentation/widgets/history_ledger_widgets.dart';
-import 'package:pos_app_mobile/features/printer/data/mappers/receipt_builder_mapper.dart';
-import 'package:pos_app_mobile/features/printer/domain/entities/printer_device.dart';
-import 'package:pos_app_mobile/features/printer/presentation/bloc/printer_bloc.dart';
-import 'package:pos_app_mobile/features/settings/data/repositories/settings_repository_impl.dart';
-import 'package:pos_app_mobile/features/settings/domain/entities/app_settings.dart';
-import 'package:pos_app_mobile/features/settings/presentation/bloc/settings_bloc.dart';
-import 'package:pos_app_mobile/features/settings/presentation/widgets/settings_sheets.dart';
-import 'package:pos_app_mobile/l10n/generated/app_localizations.dart';
-import 'package:pos_app_mobile/l10n/generated/app_localizations_id.dart';
 
 class _MockPrinterBloc extends MockBloc<PrinterEvent, PrinterState>
     implements PrinterBloc {}

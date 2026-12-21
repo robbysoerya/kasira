@@ -1,6 +1,6 @@
-import 'package:flutter/services.dart';
+import '../../../../core/platform/native_bridges.g.dart';
 
-/// Platform channel bridge to the native Android `LanSyncForegroundService`
+/// Platform bridge to the native Android `LanSyncForegroundService`
 /// (`PARTIAL_WAKE_LOCK` + `WifiLock` + persistent notification) so Host Mode
 /// stays alive even when the Host phone's screen is locked.
 abstract interface class LanForegroundBridge {
@@ -16,9 +16,11 @@ abstract interface class LanForegroundBridge {
   Future<void> openBatteryOptimizationSettings();
 }
 
-class MethodChannelLanForegroundBridge implements LanForegroundBridge {
-  static const MethodChannel _channel =
-      MethodChannel('com.robby.pos/lan_sync_service');
+class PigeonLanForegroundBridge implements LanForegroundBridge {
+  PigeonLanForegroundBridge({LanSyncHostApi? hostApi})
+      : _hostApi = hostApi ?? LanSyncHostApi();
+
+  final LanSyncHostApi _hostApi;
 
   @override
   Future<void> startHostForeground({
@@ -26,10 +28,7 @@ class MethodChannelLanForegroundBridge implements LanForegroundBridge {
     required String subtitle,
   }) async {
     try {
-      await _channel.invokeMethod<void>(
-        'startHostService',
-        <String, String>{'title': title, 'subtitle': subtitle},
-      );
+      await _hostApi.startHostService(title, subtitle);
     } on Object {
       // Gracefully no-op on non-Android platforms or unit tests.
     }
@@ -41,10 +40,7 @@ class MethodChannelLanForegroundBridge implements LanForegroundBridge {
     required String subtitle,
   }) async {
     try {
-      await _channel.invokeMethod<void>(
-        'updateHostNotification',
-        <String, String>{'title': title, 'subtitle': subtitle},
-      );
+      await _hostApi.updateHostNotification(title, subtitle);
     } on Object {
       // Ignore on unsupported platforms.
     }
@@ -53,7 +49,7 @@ class MethodChannelLanForegroundBridge implements LanForegroundBridge {
   @override
   Future<void> stopHostForeground() async {
     try {
-      await _channel.invokeMethod<void>('stopHostService');
+      await _hostApi.stopHostService();
     } on Object {
       // Ignore on unsupported platforms.
     }
@@ -62,7 +58,7 @@ class MethodChannelLanForegroundBridge implements LanForegroundBridge {
   @override
   Future<void> openBatteryOptimizationSettings() async {
     try {
-      await _channel.invokeMethod<void>('openBatteryOptimizationSettings');
+      await _hostApi.openBatteryOptimizationSettings();
     } on Object {
       // Ignore on unsupported platforms.
     }

@@ -1,26 +1,26 @@
 import 'package:bloc_test/bloc_test.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:kasira/core/constants/app_constants.dart';
+import 'package:kasira/core/database/app_database.dart';
+import 'package:kasira/core/theme/app_colors.dart';
+import 'package:kasira/core/theme/app_theme.dart';
+import 'package:kasira/features/cashier/data/repositories/cashier_repository_impl.dart';
+import 'package:kasira/features/cashier/presentation/bloc/cart_bloc.dart';
+import 'package:kasira/features/cashier/presentation/bloc/catalog_bloc.dart';
+import 'package:kasira/features/cashier/presentation/bloc/checkout_bloc.dart';
+import 'package:kasira/features/cashier/presentation/pages/cashier_page.dart';
+import 'package:kasira/features/categories/domain/entities/category.dart';
+import 'package:kasira/features/categories/presentation/bloc/categories_bloc.dart';
+import 'package:kasira/features/debts/domain/repositories/debt_repository.dart';
+import 'package:kasira/features/printer/presentation/bloc/printer_bloc.dart';
+import 'package:kasira/features/products/data/repositories/product_repository_impl.dart';
+import 'package:kasira/features/products/domain/entities/product.dart';
+import 'package:kasira/features/settings/domain/entities/app_settings.dart';
+import 'package:kasira/features/settings/domain/repositories/settings_repository.dart';
+import 'package:kasira/l10n/generated/app_localizations.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:mocktail/mocktail.dart';
-import 'package:pos_app_mobile/core/constants/app_constants.dart';
-import 'package:pos_app_mobile/core/database/app_database.dart';
-import 'package:pos_app_mobile/core/theme/app_colors.dart';
-import 'package:pos_app_mobile/core/theme/app_theme.dart';
-import 'package:pos_app_mobile/features/cashier/data/repositories/cashier_repository_impl.dart';
-import 'package:pos_app_mobile/features/cashier/presentation/bloc/cart_bloc.dart';
-import 'package:pos_app_mobile/features/cashier/presentation/bloc/catalog_bloc.dart';
-import 'package:pos_app_mobile/features/cashier/presentation/bloc/checkout_bloc.dart';
-import 'package:pos_app_mobile/features/cashier/presentation/pages/cashier_page.dart';
-import 'package:pos_app_mobile/features/categories/domain/entities/category.dart';
-import 'package:pos_app_mobile/features/categories/presentation/bloc/categories_bloc.dart';
-import 'package:pos_app_mobile/features/debts/domain/repositories/debt_repository.dart';
-import 'package:pos_app_mobile/features/printer/presentation/bloc/printer_bloc.dart';
-import 'package:pos_app_mobile/features/products/data/repositories/product_repository_impl.dart';
-import 'package:pos_app_mobile/features/products/domain/entities/product.dart';
-import 'package:pos_app_mobile/features/settings/domain/entities/app_settings.dart';
-import 'package:pos_app_mobile/features/settings/domain/repositories/settings_repository.dart';
-import 'package:pos_app_mobile/l10n/generated/app_localizations.dart';
 
 class _MockCartBloc extends MockBloc<CartEvent, CartState>
     implements CartBloc {}

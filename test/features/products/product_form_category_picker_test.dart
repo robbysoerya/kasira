@@ -1,11 +1,11 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:kasira/core/constants/app_constants.dart';
+import 'package:kasira/core/theme/app_theme.dart';
+import 'package:kasira/features/categories/domain/entities/category.dart';
+import 'package:kasira/features/products/domain/entities/product.dart';
+import 'package:kasira/features/products/presentation/widgets/product_form_dialog.dart';
+import 'package:kasira/l10n/generated/app_localizations.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:pos_app_mobile/core/constants/app_constants.dart';
-import 'package:pos_app_mobile/core/theme/app_theme.dart';
-import 'package:pos_app_mobile/features/categories/domain/entities/category.dart';
-import 'package:pos_app_mobile/features/products/domain/entities/product.dart';
-import 'package:pos_app_mobile/features/products/presentation/widgets/product_form_dialog.dart';
-import 'package:pos_app_mobile/l10n/generated/app_localizations.dart';
 
 void main() {
   testWidgets(

@@ -34,8 +34,7 @@ class LanSyncRepositoryImpl implements LanSyncRepository {
   })  : _db = db,
         _discovery = discoveryService ?? BonsoirLanDiscoveryService(),
         _transport = clientTransport ?? LanClientTransport(),
-        _foregroundBridge =
-            foregroundBridge ?? MethodChannelLanForegroundBridge(),
+        _foregroundBridge = foregroundBridge ?? PigeonLanForegroundBridge(),
         _applier = SyncOpApplier(db);
 
   static const String _keyConfig = 'lan_sync_config_v1';

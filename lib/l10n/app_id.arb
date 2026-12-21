@@ -1,0 +1,770 @@
+{
+  "@@locale": "id",
+  "appTitle": "Kasira",
+  "navCashier": "Kasir",
+  "navProducts": "Produk",
+  "navCategories": "Kategori",
+  "navHistory": "Riwayat",
+  "navDebts": "Piutang",
+  "navSettings": "Pengaturan",
+
+  "commonCancel": "Batal",
+  "commonSave": "Simpan",
+  "commonSaving": "Menyimpan...",
+  "commonDelete": "Hapus",
+  "commonConfirmDelete": "Ya, Hapus",
+  "commonEdit": "Edit",
+  "commonDuplicate": "Duplikat",
+  "commonAdd": "Tambah",
+  "commonClose": "Tutup",
+  "commonDone": "Selesai",
+  "commonReset": "Reset",
+  "commonRefresh": "Muat Ulang",
+  "commonRetry": "Coba Lagi",
+  "commonUndo": "Urungkan",
+  "commonSearch": "Cari...",
+  "commonAll": "Semua",
+  "commonLoading": "Memproses...",
+  "commonNoCategory": "— Tanpa Kategori —",
+  "commonActionCannotBeUndone": "Aksi ini tidak bisa dibatalkan.",
+  "commonRequiredField": "Wajib diisi",
+  "commonOfflineNotice": "Anda sedang offline. Hubungkan ke internet untuk melanjutkan.",
+
+  "authTitle": "Selamat Datang di Kasira",
+  "authSubtitle": "Masuk sekali secara online untuk mengaktifkan backup cloud. Setelah masuk, kasir dapat berjalan 100% offline.",
+  "authSignInGoogle": "Masuk dengan Google",
+  "authSignInHuawei": "Masuk dengan HUAWEI ID",
+  "authSignInFailed": "Gagal masuk: {message}",
+  "@authSignInFailed": {
+    "placeholders": {
+      "message": { "type": "String" }
+    }
+  },
+  "authSignOut": "Keluar Akun",
+  "authSignOutConfirm": "Keluar dari akun ini? Data transaksi lokal tetap tersimpan di perangkat.",
+  "authContinueOfflineDemo": "Lanjutkan Tanpa Akun (Offline Lokal)",
+  "onboardingTitle": "Pengaturan Awal Toko",
+  "onboardingSubtitle": "Lengkapi profil toko Anda untuk header struk pembayaran.",
+  "onboardingBackupFoundTitle": "Backup Cloud Ditemukan",
+  "onboardingBackupFoundBody": "Ditemukan backup terakhir pada {date}. Apakah Anda ingin memulihkan data toko Anda sekarang?",
+  "@onboardingBackupFoundBody": {
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "onboardingRestoreNow": "Pulihkan Sekarang",
+  "onboardingStartFresh": "Mulai Baru",
+
+  "cashierScanBarcodeHint": "Scan barcode...",
+  "cashierSearchProductHint": "Cari produk...",
+  "cashierSearchCategoryHint": "Cari kategori...",
+  "cashierManualProduct": "Produk Manual",
+  "cashierShowingProducts": "Menampilkan {count} produk",
+  "@cashierShowingProducts": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "cashierWholesale": "Grosir",
+  "cashierCartTitle": "Keranjang",
+  "cashierCartItemCount": "({count} item)",
+  "@cashierCartItemCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "cashierTotalUnits": "{count} pcs",
+  "@cashierTotalUnits": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "cashierCartEmpty": "Tambah produk untuk mulai transaksi",
+  "cashierOpenHeldCarts": "Buka Tertahan ({count})",
+  "@cashierOpenHeldCarts": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "cashierAddProducts": "Tambah Produk",
+  "cashierItemRemoved": "{name} dihapus",
+  "@cashierItemRemoved": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "cashierMaxStockReached": "Maks. stok",
+  "cashierMaxStockError": "Maksimal stok tersedia: {max}",
+  "@cashierMaxStockError": {
+    "placeholders": {
+      "max": { "type": "int" }
+    }
+  },
+  "cashierCustomBadge": "Manual",
+  "cashierHoldCart": "Tahan Transaksi",
+  "cashierHeldCartsTitle": "Transaksi Tertahan",
+  "cashierHeldCartEmpty": "Tidak ada transaksi tertahan",
+  "cashierHoldNoteHint": "Contoh: Nama Pelanggan",
+  "cashierHoldNoteLabel": "Catatan (Opsional)",
+  "cashierHoldDescription": "Transaksi akan disimpan sementara sehingga Anda dapat melayani pelanggan lain.",
+  "cashierHoldSuccess": "Transaksi berhasil ditahan",
+  "cashierResume": "Lanjutkan",
+  "cashierResumeOverwriteWarning": "Keranjang saat ini tidak kosong. Melanjutkan transaksi tertahan akan menggantikan keranjang saat ini.",
+  "cashierResumeConfirm": "Tetap Lanjutkan",
+  "cashierTotal": "Total",
+  "cashierPay": "Bayar",
+  "cashierContinueToPayment": "Lanjutkan Pembayaran",
+  "cashierOpen": "Buka",
+  "cashierResumeHeldHint": "Ketuk untuk melanjutkan",
+  "cashierCash": "Tunai",
+  "cashierNoDownPayment": "Tanpa DP",
+  "cashierEnterAmountHint": "Masukkan nominal atau pilih pecahan",
+  "cashierTapToEnlargeQr": "Ketuk QR untuk perbesar",
+  "cashierEditQuantityTitle": "Ubah Jumlah",
+  "cashierChange": "Kembalian",
+  "cashierShortage": "Kurang",
+  "cashierExactCash": "Uang Pas",
+  "cashierDebt": "Hutang",
+  "cashierDebtZeroWarning": "Nominal DP sudah melunasi total belanja. Gunakan Tunai atau kurangi DP.",
+  "cashierSwitchToCash": "Pindah ke Tunai",
+  "cashierQris": "QRIS",
+  "cashierOutOfStock": "Stok habis!",
+  "cashierProductAdded": "{name} ditambahkan",
+  "@cashierProductAdded": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "cashierBarcodeNotRegistered": "Barcode tidak terdaftar: {code}",
+  "@cashierBarcodeNotRegistered": {
+    "placeholders": {
+      "code": { "type": "String" }
+    }
+  },
+  "cashierRegisterNewProduct": "Register Produk Baru",
+  "cashierPickProductTitle": "Pilih Produk",
+  "cashierDuplicateBarcodeInfo": "Barcode {code} ditemukan di {count} produk",
+  "@cashierDuplicateBarcodeInfo": {
+    "placeholders": {
+      "code": { "type": "String" },
+      "count": { "type": "int" }
+    }
+  },
+  "cashierAddManualProductTitle": "Tambah Produk Manual",
+  "cashierAddToCart": "Tambah ke Keranjang",
+  "cashierSaveAndAdd": "Simpan & Tambah",
+  "cashierConfirmPaymentTitle": "Konfirmasi Pembayaran",
+  "cashierTotalPaid": "Total Dibayar",
+  "cashierTotalPurchase": "Total Belanja",
+  "cashierConfirmPaymentButton": "Konfirmasi Pembayaran",
+  "cashierConfirmResetTitle": "Konfirmasi Reset",
+  "cashierConfirmResetBody": "Apakah Anda yakin ingin mengosongkan keranjang?",
+  "cashierConfirmResetButton": "Ya, Kosongkan",
+  "cashierQrisPaymentTitle": "Pembayaran QRIS",
+  "cashierQrisNoImage": "Gambar QRIS belum diatur. Pergi ke Pengaturan untuk menambahkan gambar QRIS.",
+  "cashierQrisTotalLabel": "Total yang harus dibayar",
+  "cashierQrisInstruction": "Minta pelanggan scan QR di atas, lalu konfirmasi setelah pembayaran diterima.",
+  "cashierQrisConfirmButton": "Pembayaran Diterima",
+  "cashierSelectCustomerDebtTitle": "Pilih Pelanggan — Hutang",
+  "cashierConfirmDebtTitle": "Konfirmasi Hutang",
+  "cashierRecordDebtFor": "Catat Hutang Untuk",
+  "cashierDownPayment": "Dibayar Awal (DP)",
+  "cashierTotalDebt": "Total Hutang",
+  "cashierConfirmDebtButton": "Ya, Catat Hutang",
+  "cashierTransactionSuccess": "Transaksi berhasil!",
+  "cashierQrisSuccess": "Pembayaran QRIS berhasil!",
+  "cashierDebtRecorded": "Hutang {customer} dicatat!",
+  "@cashierDebtRecorded": {
+    "placeholders": {
+      "customer": { "type": "String" }
+    }
+  },
+  "cashierViewCart": "Lihat Keranjang",
+  "cashierDecreaseQty": "Kurangi jumlah",
+
+  "receiptTitle": "Transaksi Berhasil",
+  "receiptTime": "Waktu",
+  "receiptTransactionNumber": "No. Transaksi",
+  "receiptMethod": "Metode",
+  "receiptPaidFull": "Lunas",
+  "receiptRemainingDebt": "Sisa {amount} (Hutang)",
+  "@receiptRemainingDebt": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "receiptPrint": "Cetak",
+  "receiptReprint": "Cetak Ulang",
+  "receiptShare": "Bagikan",
+  "receiptShareFailed": "Gagal membagikan struk",
+  "receiptTxnIdCopied": "Nomor struk disalin",
+  "receiptShareCaption": "Struk {txnId} · {storeName} · Total {total}",
+  "@receiptShareCaption": {
+    "placeholders": {
+      "txnId": { "type": "String" },
+      "storeName": { "type": "String" },
+      "total": { "type": "String" }
+    }
+  },
+  "receiptPrintSuccess": "Berhasil print!",
+  "receiptDefaultFooter": "Terima kasih!",
+  "receiptDateLabel": "Tanggal",
+  "receiptTimeLabel": "Jam",
+  "receiptNumberLabel": "No",
+  "receiptVoidTransaction": "Batalkan Transaksi",
+  "receiptVoidConfirmTitle": "Batalkan Transaksi {txnId}?",
+  "@receiptVoidConfirmTitle": {
+    "placeholders": {
+      "txnId": { "type": "String" }
+    }
+  },
+  "receiptVoidConfirmBody": "Transaksi akan dihapus dari riwayat dan stok produk yang dilacak akan dikembalikan otomatis.",
+  "receiptVoidConfirmDebtNote": "Catatan piutang dan pembayaran terkait transaksi ini juga akan dihapus.",
+  "receiptVoidConfirmButton": "Ya, Batalkan",
+  "receiptVoidFailed": "Gagal membatalkan transaksi",
+  "historyTransactionVoided": "Transaksi dibatalkan & stok dikembalikan",
+
+  "productsTitle": "Produk",
+  "productsAddFirst": "Tambah produk pertama",
+  "productsEmpty": "Belum ada produk",
+  "productsNotFound": "Produk tidak ditemukan",
+  "productsAddTitle": "Tambah Produk",
+  "productsEditTitle": "Edit Produk",
+  "productsDuplicateTitle": "Duplikat Produk",
+  "productsNameLabel": "Nama Produk",
+  "productsCategoryLabel": "Kategori",
+  "productsBarcodeLabel": "Barcode (opsional)",
+  "productsPriceLabel": "Harga Jual (Rp)",
+  "productsWholesalePriceLabel": "Harga Grosir (Rp)",
+  "productsTrackStockLabel": "Aktifkan stok",
+  "productsInitialStockLabel": "Stok Awal",
+  "productsLowStockThresholdLabel": "Batas Stok Rendah",
+  "productsQuantityLabel": "Kuantitas",
+  "productsStockBadge": "Stok: {stock}",
+  "@productsStockBadge": {
+    "placeholders": {
+      "stock": { "type": "int" }
+    }
+  },
+  "productsNoStock": "Tanpa Stok",
+  "productsOutOfStock": "Habis",
+  "productsLowStock": "Stok Rendah",
+  "productsSaved": "Produk ditambahkan",
+  "productsUpdated": "Produk diperbarui",
+  "productsDeleted": "Produk dihapus",
+  "productsDeleteTitle": "Hapus Produk",
+  "productsDeleteConfirm": "Hapus produk \"{name}\"?",
+  "@productsDeleteConfirm": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "productsFilterAll": "Semua",
+  "productsFilterLowStock": "Stok Menipis",
+  "productsFilterOutOfStock": "Habis",
+  "productsFilterEmpty": "Tidak ada produk sesuai filter ini",
+  "productsResetFilter": "Reset Filter",
+  "productsRestockAction": "Restok / Opname",
+  "productsStockHistoryAction": "Riwayat Stok",
+  "productsStockAdjustTitle": "Restok & Opname Stok",
+  "productsStockCurrent": "Stok saat ini: {stock}",
+  "@productsStockCurrent": {
+    "placeholders": {
+      "stock": { "type": "int" }
+    }
+  },
+  "productsStockModeIn": "+ Masuk",
+  "productsStockModeOut": "- Keluar",
+  "productsStockModeSet": "Atur Stok",
+  "productsStockQtyInLabel": "Jumlah Masuk",
+  "productsStockQtyOutLabel": "Jumlah Keluar",
+  "productsStockQtySetLabel": "Stok Baru (Fisik)",
+  "productsStockPreviewLabel": "Perubahan Stok",
+  "productsStockNoteHint": "Contoh: Kulakan pagi / Rusak",
+  "productsStockAdjustedSuccess": "Stok diperbarui",
+  "productsStockQtyInvalid": "Masukkan jumlah lebih dari 0",
+  "productsStockAlreadyEmpty": "Stok sudah 0, tidak dapat dikurangi",
+  "productsStockHistoryTitle": "Riwayat Stok",
+  "productsStockHistoryEmpty": "Belum ada riwayat pergerakan stok",
+  "productsStockReasonSale": "Penjualan",
+  "productsStockReasonRestock": "Restok",
+  "productsStockReasonDeduct": "Pengurangan",
+  "productsStockReasonOpname": "Stok Opname",
+  "productsStockReasonVoid": "Pembatalan Transaksi",
+  "productsStockReasonManual": "Penyesuaian Manual",
+
+  "categoriesTitle": "Kategori",
+  "categoriesEmpty": "Belum ada kategori",
+  "categoriesNotFound": "Kategori tidak ditemukan",
+  "categoriesAddFirst": "Tambah kategori pertama",
+  "categoriesAddTitle": "Tambah Kategori",
+  "categoriesEditTitle": "Edit Kategori",
+  "categoriesNameLabel": "Nama Kategori",
+  "categoriesNameHint": "Contoh: Makanan",
+  "categoriesAdded": "Kategori ditambahkan",
+  "categoriesUpdated": "Kategori diperbarui",
+  "categoriesDeleted": "Kategori dihapus",
+  "categoriesDeleteBlocked": "Tidak bisa hapus: ada {count} produk dalam kategori ini",
+  "@categoriesDeleteBlocked": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "categoriesDeleteTitle": "Hapus Kategori",
+  "categoriesDeleteConfirm": "Hapus kategori \"{name}\"?",
+  "@categoriesDeleteConfirm": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+
+  "historyTitle": "Riwayat Transaksi",
+  "historyRevenue": "Total Pendapatan",
+  "historyRevenueToday": "Total Pendapatan Hari Ini",
+  "historyRemainingDebt": "Sisa Piutang",
+  "historyBestSeller": "Produk Terlaris",
+  "historyLargestTransaction": "Transaksi Terbesar",
+  "historyFilterAll": "Semua",
+  "historyFilterPos": "Kasir (POS)",
+  "historyFilterDebtPayment": "Piutang",
+  "historyEmptyPeriod": "Tidak ada transaksi pada periode ini",
+  "historyEmptyAll": "Belum ada catatan",
+  "historyDebtSettlement": "PELUNASAN PIUTANG",
+  "historyDetailTitle": "Detail {txnId}",
+  "@historyDetailTitle": {
+    "placeholders": {
+      "txnId": { "type": "String" }
+    }
+  },
+  "historySelectDateRange": "Pilih Tanggal",
+  "historyPresetToday": "Hari Ini",
+  "historyPreset7Days": "7 Hari",
+  "historyPreset30Days": "30 Hari",
+  "historyPresetAll": "Semua",
+  "historyYesterday": "Kemarin",
+  "historyTransactionCount": "{count} transaksi",
+  "@historyTransactionCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "historyItemCount": "{count} item",
+  "@historyItemCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "historySoldCount": "{count} terjual",
+  "@historySoldCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "historyDpLabel": "DP {amount}",
+  "@historyDpLabel": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "historyDefaultCustomer": "Pelanggan",
+  "historyDebtSettlementBadge": "Pelunasan",
+  "historyDebtPaymentDetailTitle": "Detail Pelunasan",
+  "historyPaymentNoteLabel": "Catatan",
+  "historyShowAllEntries": "Tampilkan Semua",
+  "historyViewAllPeriods": "Lihat Semua Periode",
+  "historyClosingButton": "Ringkasan",
+  "historyClosingTitle": "Ringkasan Kasir",
+  "historyClosingExpectedCash": "Perkiraan Uang Tunai di Laci",
+  "historyClosingExpectedCashHint": "Penjualan tunai + DP & pelunasan piutang",
+  "historyClosingPaymentBreakdown": "Rincian Pendapatan",
+  "historyClosingCashSales": "Penjualan Tunai ({count}x)",
+  "@historyClosingCashSales": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "historyClosingQrisSales": "Pembayaran QRIS ({count}x)",
+  "@historyClosingQrisSales": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "historyClosingDebtPayments": "DP & Pelunasan Piutang",
+  "historyClosingDebtSection": "Ringkasan Piutang",
+  "historyClosingNewDebtSales": "Transaksi Piutang ({count}x)",
+  "@historyClosingNewDebtSales": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "historyClosingCashCheckTitle": "Cek Laci Kasir (Opsional)",
+  "historyClosingActualCashLabel": "Uang Fisik di Laci (Rp)",
+  "historyClosingVarianceMatch": "Cocok / Pas",
+  "historyClosingVarianceOver": "Selisih Lebih +{amount}",
+  "@historyClosingVarianceOver": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "historyClosingVarianceShort": "Selisih Kurang -{amount}",
+  "@historyClosingVarianceShort": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "historyClosingPeriodAll": "Semua Periode",
+  "historyClosingShare": "Bagikan",
+  "historyClosingPrint": "Cetak",
+
+  "debtsTitle": "Piutang",
+  "debtsSearchCustomerHint": "Cari nama / no HP...",
+  "debtsNoCustomers": "Belum ada pelanggan",
+  "debtsCustomerNotFound": "Pelanggan tidak ditemukan",
+  "debtsSelectCustomerPrompt": "Pilih pelanggan untuk melihat detail hutang",
+  "debtsAddCustomer": "Tambah Pelanggan",
+  "debtsNewCustomer": "Pelanggan Baru",
+  "debtsCustomerNameLabel": "Nama Pelanggan",
+  "debtsCustomerPhoneLabel": "No. HP / WhatsApp",
+  "debtsCustomerAdded": "Pelanggan ditambahkan",
+  "debtsCustomerNameExists": "Nama pelanggan sudah digunakan",
+  "debtsAllPaid": "Semua Lunas",
+  "debtsRemainingChip": "Sisa: {amount}",
+  "@debtsRemainingChip": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "debtsPayAllButton": "Bayar Hutang",
+  "debtsRemindButton": "Pengingat",
+  "debtsReminderSheetTitle": "Pengingat Piutang",
+  "debtsReminderSheetSubtitle": "Pratinjau pesan sebelum dikirim ke WhatsApp atau aplikasi pesan lain.",
+  "debtsReminderCopy": "Salin Pesan",
+  "debtsReminderShare": "Bagikan",
+  "debtsReminderCopied": "Pesan pengingat disalin",
+  "debtsReminderGreeting": "Halo {customerName},",
+  "@debtsReminderGreeting": {
+    "placeholders": {
+      "customerName": { "type": "String" }
+    }
+  },
+  "debtsReminderIntro": "Berikut informasi tagihan piutang yang masih berjalan di {storeName}:",
+  "@debtsReminderIntro": {
+    "placeholders": {
+      "storeName": { "type": "String" }
+    }
+  },
+  "debtsReminderTotalLine": "Total Sisa Piutang: {amount}",
+  "@debtsReminderTotalLine": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "debtsReminderMoreBills": "...dan {count} tagihan lainnya",
+  "@debtsReminderMoreBills": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "debtsReminderClosing": "Terima kasih atas perhatian dan kerja samanya.",
+  "debtsPaySingleButton": "Terima Pembayaran",
+  "debtsPayTotalTitle": "Bayar Piutang Total",
+  "debtsStatusPaid": "Lunas",
+  "debtsStatusPartial": "Sebagian",
+  "debtsStatusPending": "Belum Bayar",
+  "debtsAgeToday": "Hari ini",
+  "debtsAgeOneDay": "1 hari lalu",
+  "debtsAgeDays": "{days} hari lalu",
+  "@debtsAgeDays": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+  "debtsAlreadyPaid": "Sudah Dibayar",
+  "debtsRemaining": "Sisa Hutang",
+  "debtsPaymentAmountLabel": "Nominal Pembayaran (Rp)",
+  "debtsNoteOptional": "Catatan (opsional)",
+  "debtsFifoHint": "Pembayaran akan dialokasikan otomatis ke hutang paling lama terlebih dahulu.",
+  "debtsConfirmPay": "Konfirmasi Bayar",
+  "debtsFilterAll": "Semua",
+  "debtsFilterActive": "Ada Hutang",
+  "debtsFilterPaid": "Lunas",
+  "debtsDetailFilterUnpaid": "Belum Lunas ({count})",
+  "@debtsDetailFilterUnpaid": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "debtsDetailFilterPaid": "Lunas ({count})",
+  "@debtsDetailFilterPaid": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "debtsBillCount": "{count} tagihan",
+  "@debtsBillCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "debtsAgeShortDays": "{days} hr",
+  "@debtsAgeShortDays": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+  "debtsPhoneCopied": "No. HP disalin",
+  "debtsPaymentHistoryHeader": "Riwayat Pembayaran ({count})",
+  "@debtsPaymentHistoryHeader": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "debtsRemainingAfterPay": "Sisa setelah bayar",
+  "debtsWillBePaidOff": "Lunas!",
+  "debtsClearFilter": "Reset Filter",
+  "debtsPaidOffSuccess": "Hutang lunas!",
+  "debtsPaymentRecorded": "Pembayaran dicatat",
+  "debtsNoDebts": "Belum ada hutang",
+  "debtsTransactionLink": "Transaksi {txnId}",
+  "@debtsTransactionLink": {
+    "placeholders": {
+      "txnId": { "type": "String" }
+    }
+  },
+  "debtsActiveCount": "{count} hutang aktif",
+  "@debtsActiveCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "debtsAmountInvalid": "Nominal harus lebih dari 0",
+  "debtsAmountExceeds": "Melebihi sisa hutang ({remaining})",
+  "@debtsAmountExceeds": {
+    "placeholders": {
+      "remaining": { "type": "String" }
+    }
+  },
+
+  "settingsTitle": "Pengaturan",
+  "settingsStoreGroupTitle": "Toko & Pembayaran",
+  "settingsHardwareGroupTitle": "Perangkat & Kasir",
+  "settingsDataGroupTitle": "Cadangan Data",
+  "settingsAccountSection": "Akun Cloud",
+  "settingsStoreInfoSection": "Informasi Toko",
+  "settingsStoreInfoHint": "Tampil di bagian header struk pembayaran.",
+  "settingsStoreNameLabel": "Nama Toko",
+  "settingsStoreAddressLabel": "Alamat Toko",
+  "settingsStorePhoneLabel": "Nomor Telepon / WhatsApp",
+  "settingsSaveStoreInfo": "Simpan Informasi Toko",
+  "settingsStoreInfoSaved": "Informasi toko disimpan",
+  "settingsReceiptFooterSection": "Footer Struk",
+  "settingsReceiptFooterHint": "Tampil di bagian bawah struk.",
+  "settingsReceiptFooterSaved": "Footer struk disimpan",
+  "settingsReceiptPreviewLabel": "Pratinjau Struk",
+  "settingsUseDefaultFooter": "Gunakan Default",
+  "settingsQrisSection": "Gambar QRIS",
+  "settingsQrisHint": "Pilih foto/gambar QRIS Anda. Disimpan di perangkat ini saja — tidak ikut backup.",
+  "settingsQrisUpload": "Pilih Gambar",
+  "settingsQrisReplace": "Ganti Gambar",
+  "settingsQrisActive": "Aktif",
+  "settingsQrisNotSet": "Belum diatur",
+  "settingsQrisDeleteConfirmTitle": "Hapus Gambar QRIS?",
+  "settingsQrisDeleteConfirmBody": "Gambar QRIS tidak akan lagi tampil saat pembayaran QRIS di Kasir.",
+  "settingsQrisSaved": "Gambar QRIS disimpan",
+  "settingsQrisDeleted": "Gambar QRIS dihapus",
+  "settingsBarcodeSection": "Pengaturan Barcode",
+  "settingsBarcodeHint": "Tentukan perilaku saat barcode yang discan di Kasir belum terdaftar.",
+  "settingsBarcodePromptCreate": "Tampilkan form tambah produk",
+  "settingsBarcodeReject": "Tolak & tampilkan peringatan",
+  "settingsBarcodeSaved": "Pengaturan barcode disimpan",
+  "settingsPrinterSection": "Printer Bluetooth",
+  "settingsPrinterConnected": "Terhubung: {name}",
+  "@settingsPrinterConnected": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "settingsPrinterDisconnected": "Terputus: {name}",
+  "@settingsPrinterDisconnected": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "settingsPrinterNone": "Belum ada printer",
+  "settingsPrinterScan": "Cari & Hubungkan",
+  "settingsPrinterReconnect": "Hubungkan Kembali",
+  "settingsPrinterConnecting": "Menghubungkan...",
+  "settingsPrinterConnectSuccess": "Printer berhasil terhubung",
+  "settingsPrinterDisconnectSuccess": "Koneksi printer diputus",
+  "settingsPrinterDisconnect": "Putuskan",
+  "settingsPrinterTestPrint": "Tes Cetak",
+  "settingsPrinterPaperWidth": "Ukuran Kertas",
+  "settingsPrinterPaper58": "58 mm (32 karakter)",
+  "settingsPrinterPaper80": "80 mm (48 karakter)",
+  "settingsPrinterSelectTitle": "Pilih Printer Bluetooth",
+  "settingsPrinterPairedHint": "Pastikan printer thermal sudah dipasangkan (paired) di pengaturan Bluetooth perangkat.",
+  "settingsPrinterNoDevices": "Tidak ada perangkat Bluetooth ditemukan",
+  "settingsPrinterNotConnected": "Printer tidak terhubung.",
+  "settingsBackupSection": "Backup & Restore",
+  "settingsBackupReminderTitle": "Waktunya Backup Data!",
+  "settingsBackupReminderBody": "Sudah lebih dari seminggu (atau belum pernah) sejak backup terakhir. Cadangkan data Anda sekarang.",
+  "settingsLastBackup": "Terakhir backup: {date}",
+  "@settingsLastBackup": {
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "settingsBackupCloud": "Backup ke Cloud",
+  "settingsRestoreCloud": "Restore dari Cloud",
+  "settingsRestoreCloudSubtitle": "Pulihkan data dari penyimpanan Cloud",
+  "settingsExportLocal": "Export Lokal (.json.gz)",
+  "settingsExportLocalSubtitle": "Simpan file cadangan ke perangkat",
+  "settingsImportLocal": "Import Lokal (.json.gz)",
+  "settingsImportLocalSubtitle": "Pulihkan data dari file .json.gz / .json",
+  "settingsBackupCloudSuccess": "Backup berhasil diunggah ke Cloud",
+  "settingsExportLocalSuccess": "Backup lokal berhasil dibuat",
+  "settingsRestoreSuccess": "Restore data berhasil!",
+  "settingsConfirmRestoreTitle": "Konfirmasi Restore",
+  "settingsConfirmRestoreBody": "Restore akan MENGGANTI SEMUA DATA saat ini dengan isi backup. Lanjutkan?",
+  "settingsConfirmRestoreButton": "Ya, Restore",
+  "settingsCloudBackupsTitle": "Daftar Backup Cloud",
+  "settingsCloudBackupsEmpty": "Belum ada backup di Cloud",
+  "settingsCloudBackupsLoadFailed": "Gagal memuat daftar backup Cloud",
+  "settingsBackupProgressCloudUpload": "Mengunggah backup ke Cloud...",
+  "settingsBackupProgressCloudRestore": "Mengunduh & memulihkan dari Cloud...",
+  "settingsBackupProgressLocalExport": "Menyiapkan file backup lokal...",
+  "settingsBackupProgressLocalImport": "Memulihkan data dari file backup...",
+  "settingsBackupProgressHint": "Mohon tunggu dan jangan tutup aplikasi hingga proses selesai.",
+  "settingsDangerZone": "Zona Bahaya",
+  "settingsClearAllData": "Hapus Semua Data",
+  "settingsClearAllBody": "Tindakan ini akan menghapus seluruh data produk, kategori, riwayat transaksi, piutang, dan pengaturan. Aksi ini tidak bisa dibatalkan.",
+  "settingsClearAllConfirm": "Ya, Hapus Semua",
+  "settingsClearAllDone": "Semua data dihapus",
+
+  "errorGeneric": "Terjadi kesalahan: {message}",
+  "@errorGeneric": {
+    "placeholders": {
+      "message": { "type": "String" }
+    }
+  },
+  "errorDatabase": "Kesalahan database lokal.",
+  "errorNetworkOffline": "Tidak ada koneksi internet.",
+  "errorBluetoothPermission": "Izin Bluetooth diperlukan untuk mencetak struk.",
+  "errorBluetoothUnavailable": "Bluetooth tidak aktif atau tidak tersedia.",
+  "errorInvalidBackupFormat": "Format file backup tidak valid.",
+
+  "scannerTitle": "Scan Barcode",
+  "scannerHint": "Arahkan kamera ke barcode produk",
+  "scannerCameraTooltip": "Scan dengan kamera",
+  "scannerToggleTorch": "Lampu kilat",
+  "scannerSwitchCamera": "Ganti kamera",
+  "scannerPermissionDenied": "Izin kamera ditolak. Aktifkan izin kamera di pengaturan perangkat untuk memindai barcode.",
+  "scannerUnavailable": "Kamera tidak tersedia pada perangkat ini.",
+  "scannerErrorGeneric": "Tidak dapat memulai kamera. Coba lagi atau ketik barcode secara manual.",
+  "scannerTypeManually": "Ketik Manual",
+
+  "settingsPrinterAutoPrint": "Cetak Struk Otomatis",
+  "settingsPrinterAutoPrintHint": "Langsung cetak saat checkout selesai jika printer Bluetooth terhubung.",
+  "settingsPrinterAutoPrintOn": "Otomatis",
+  "debtReceiptTitle": "Bukti Pembayaran Piutang",
+  "debtReceiptShareButton": "Bagikan",
+  "debtReceiptPrintButton": "Cetak",
+  "debtReceiptPaidAmount": "Jumlah Dibayar",
+  "debtReceiptRemaining": "Sisa Hutang",
+  "debtReceiptPaidOff": "LUNAS",
+  "debtReceiptShareHeader": "BUKTI PEMBAYARAN PIUTANG",
+  "debtReceiptShareFailed": "Gagal membagikan bukti pembayaran",
+  "debtsViewPaymentReceipt": "Bukti",
+
+  "exportCsvButton": "Export CSV",
+  "exportSalesCsvTooltip": "Export laporan penjualan (.csv)",
+  "exportInventoryCsvTooltip": "Export daftar stok produk (.csv)",
+  "exportCsvEmpty": "Tidak ada data untuk diekspor",
+  "exportCsvSuccess": "File CSV siap dibagikan",
+  "exportCsvFailed": "Gagal membuat file CSV",
+
+  "debtsEditCustomerTitle": "Edit Pelanggan",
+  "debtsCustomerUpdated": "Data pelanggan diperbarui",
+  "debtsCustomerDeleted": "Pelanggan dihapus",
+  "debtsDeleteCustomerTitle": "Hapus Pelanggan",
+  "debtsDeleteCustomerConfirm": "Hapus pelanggan \"{name}\"?",
+  "@debtsDeleteCustomerConfirm": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "debtsDeleteCustomerBlocked": "Tidak bisa hapus: pelanggan masih memiliki {count} catatan hutang",
+  "@debtsDeleteCustomerBlocked": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+
+  "lanSyncSectionTitle": "Sinkronisasi Wi-Fi",
+  "lanSyncSheetSubtitle": "Hubungkan beberapa perangkat kasir di jaringan Wi-Fi yang sama tanpa internet.",
+  "lanSyncRoleStandalone": "Mandiri",
+  "lanSyncRoleHost": "Kasir Utama",
+  "lanSyncRoleClient": "Kasir Pembantu",
+  "lanSyncStatusOff": "Nonaktif",
+  "lanSyncStatusHosting": "Host · {count} Kasir",
+  "@lanSyncStatusHosting": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "lanSyncStatusConnected": "Terhubung",
+  "lanSyncStatusSyncing": "Menyinkronkan...",
+  "lanSyncStatusOffline": "Offline",
+  "lanSyncStatusOfflinePending": "Offline · {count} antre",
+  "@lanSyncStatusOfflinePending": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "lanSyncStartHost": "Aktifkan Kasir Utama",
+  "lanSyncHostStarted": "Kasir Utama Wi-Fi aktif",
+  "lanSyncHostAddressLabel": "Alamat LAN",
+  "lanSyncPairingQrHint": "Scan QR ini dari HP Kasir Pembantu untuk pairing & menyalin data toko.",
+  "lanSyncRefreshQr": "Perbarui QR",
+  "lanSyncPairedDevicesTitle": "Perangkat Terhubung ({count})",
+  "@lanSyncPairedDevicesTitle": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "lanSyncNoPairedDevices": "Belum ada perangkat Kasir Pembantu yang terhubung.",
+  "lanSyncRevokeDevice": "Putuskan",
+  "lanSyncRevokeConfirmTitle": "Putuskan Perangkat?",
+  "lanSyncRevokeConfirmBody": "Perangkat \"{name}\" tidak akan bisa menyinkronkan data lagi sampai pairing ulang.",
+  "@lanSyncRevokeConfirmBody": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "lanSyncPeerRevoked": "Akses perangkat dicabut",
+  "lanSyncBatteryHint": "Agar Host tetap aktif saat layar dikunci, matikan pembatasan baterai untuk Kasira.",
+  "lanSyncBatteryButton": "Pengaturan Baterai",
+  "lanSyncScanQrToPair": "Scan QR Kasir Utama",
+  "lanSyncClientPairHint": "Scan QR dari Kasir Utama di Wi-Fi yang sama. Kasir Pembantu berjalan dalam Mode Kasir Saja.",
+  "lanSyncPairedSuccess": "Berhasil terhubung ke Kasir Utama!",
+  "lanSyncSyncedSuccess": "Sinkronisasi selesai",
+  "lanSyncSyncNow": "Sinkronkan Sekarang",
+  "lanSyncPendingCount": "{count} transaksi menunggu sinkronisasi",
+  "@lanSyncPendingCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "lanSyncAllSynced": "Semua data sudah tersinkronisasi",
+  "lanSyncHostPrinterReady": "Printer Host siap ({name})",
+  "@lanSyncHostPrinterReady": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "lanSyncHostPrinterUnavailable": "Printer Host belum terhubung",
+  "lanSyncSwitchStandalone": "Matikan Sinkronisasi (Mandiri)",
+  "lanSyncSwitchedStandalone": "Beralih ke mode Mandiri",
+  "lanSyncReadOnlyBanner": "Mode Kasir Saja — katalog & stok dikelola oleh Kasir Utama",
+  "lanSyncDeviceNameLabel": "Nama Perangkat"
+}

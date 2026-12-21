@@ -1,0 +1,47 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "POS Kasir (GMS - Debug)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main_gms.dart",
+      "args": [
+        "--flavor",
+        "gms"
+      ]
+    },
+    {
+      "name": "POS Kasir (HMS - Debug)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main_hms.dart",
+      "args": [
+        "--flavor",
+        "hms"
+      ]
+    },
+    {
+      "name": "POS Kasir (GMS - Release)",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "release",
+      "program": "lib/main_gms.dart",
+      "args": [
+        "--flavor",
+        "gms"
+      ]
+    },
+    {
+      "name": "POS Kasir (HMS - Release)",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "release",
+      "program": "lib/main_hms.dart",
+      "args": [
+        "--flavor",
+        "hms"
+      ]
+    }
+  ]
+}
